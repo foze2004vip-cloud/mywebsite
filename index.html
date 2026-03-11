@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>واجهة روابط</title>
+  <style>
+    :root{--accent:#ff3b30}
+    *{box-sizing:border-box}
+    body{font-family: "Segoe UI", Tahoma, Arial, sans-serif; margin:0; background:#f6f7fb; color:#111}
+    .wrap{max-width:900px;margin:48px auto;padding:20px}
+    header{text-align:center;margin-bottom:18px}
+    h1{margin:0 0 6px;font-size:22px}
+    p.lead{margin:0;color:#555}
+
+    .grid{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+    .card{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(10,20,40,0.06);overflow:hidden;max-width:420px;width:calc(50% - 9px);text-align:center}
+    .card a{display:block;text-decoration:none;color:inherit}
+    .media{height:220px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#eef1ff,#ffffff)}
+    .media img{max-width:100%;max-height:100%;object-fit:contain}
+    .body{padding:14px}
+    .title{font-weight:700;margin-bottom:8px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+
+    @media (max-width:640px){
+      .card{width:100%}
+      .media{height:180px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>اختيار نوع التطبيق</h1>
+      <p class="lead">اضغط على الخيار للانتقال للتطبيق</p>
+    </header>
+
+    <div class="grid">
+      
+      <!-- تطبيق العميل -->
+      <div class="card">
+        <a href="https://play.google.com/store/apps/details?id=com.zein.ride" target="_blank">
+          <div class="media">
+            <img src="zain.jpg" alt="تطبيق العميل">
+          </div>
+          <div class="body">
+            <div class="title">تطبيق العميل</div>
+            <span class="btn">تحميل التطبيق</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- للكابتن -->
+      <div class="card">
+        <a href="https://play.google.com/store/apps/details?id=com.zeinride.driver" target="_blank">
+          <div class="media">
+            <img src="zain2.jpg" alt="للكابتن">
+          </div>
+          <div class="body">
+            <div class="title">خيار للكابتن</div>
+            <span class="btn">تحميل التطبيق</span>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
